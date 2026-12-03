@@ -61,3 +61,5 @@ html{scroll-behavior:auto}h1{letter-spacing:-3px}h1 span{white-space:normal}h1 s
 .device-note{font-size:13px;opacity:.8;margin-top:10px}
 footer .tm{flex-basis:100%;font-size:11px;opacity:.7}
 @media (max-width:640px){.big-tiles{gap:12px}}
+
+.scene-tiles.phone-shots img{aspect-ratio:auto;object-fit:contain;box-shadow:0 12px 32px rgb(36 60 50 / .14)}
