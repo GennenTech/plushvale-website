@@ -51,3 +51,13 @@ html{scroll-behavior:auto}h1{letter-spacing:-3px}h1 span{white-space:normal}h1 s
 .mode-lead{margin:44px auto 0;max-width:720px}.mode-lead img{display:block;width:100%;height:auto;box-shadow:0 12px 32px rgb(36 60 50 / .14)}
 .badge-space{flex-wrap:wrap;gap:12px}
 @media(max-width:760px){.mode-lead{margin-top:30px}}
+/* 2026-12-03: clean board hero, big-screen section, device notes */
+.board-stage.clean{box-shadow:none;border-radius:0;overflow:visible}
+.board-stage.clean>img{filter:drop-shadow(0 12px 24px rgb(36 60 50 / .18))}
+.bigscreen{text-align:center}
+.big-tiles{display:flex;justify-content:center;gap:22px;max-width:820px;margin:24px auto 0}
+.big-tiles figure{margin:0;flex:1;min-width:0}
+.big-tiles img{display:block;width:100%;height:auto;border-radius:var(--media-radius,18px);box-shadow:0 12px 32px rgb(36 60 50 / .14)}
+.device-note{font-size:13px;opacity:.8;margin-top:10px}
+footer .tm{flex-basis:100%;font-size:11px;opacity:.7}
+@media (max-width:640px){.big-tiles{gap:12px}}
