@@ -1,10 +1,10 @@
 {
-  "/go": "https://apps.apple.com/us/app/id6826568775",
-  "/go/tt": "https://apps.apple.com/us/app/id6826568775",
-  "/go/yt": "https://apps.apple.com/us/app/id6826568775",
-  "/go/ig": "https://apps.apple.com/us/app/id6826568775",
-  "/go/x": "https://apps.apple.com/us/app/id6826568775",
-  "/go/ri": "https://apps.apple.com/us/app/id6826568775",
-  "/go/rc": "https://apps.apple.com/us/app/id6826568775",
-  "/go/rp": "https://apps.apple.com/us/app/id6826568775"
+  "/go": "https://apps.apple.com/app/apple-store/id6826568775?pt=128855832&ct=go_direct&mt=8",
+  "/go/tt": "https://apps.apple.com/app/apple-store/id6826568775?pt=128855832&ct=tt_v11_bio&mt=8",
+  "/go/yt": "https://apps.apple.com/app/apple-store/id6826568775?pt=128855832&ct=yt_v11_shorts&mt=8",
+  "/go/ig": "https://apps.apple.com/app/apple-store/id6826568775?pt=128855832&ct=ig_v11_bio&mt=8",
+  "/go/x": "https://apps.apple.com/app/apple-store/id6826568775?pt=128855832&ct=x_v11_launch&mt=8",
+  "/go/ri": "https://apps.apple.com/app/apple-store/id6826568775?pt=128855832&ct=rd_v11_iosgaming&mt=8",
+  "/go/rc": "https://apps.apple.com/app/apple-store/id6826568775?pt=128855832&ct=rd_v11_cozygamers&mt=8",
+  "/go/rp": "https://apps.apple.com/app/apple-store/id6826568775?pt=128855832&ct=rd_v11_puzzlegames&mt=8"
 }
